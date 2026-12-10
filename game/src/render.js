@@ -338,7 +338,7 @@ function drawHouse(ctx) {
   ctx.fillText('Farmhouse', x + 110, y + 40);
 }
 
-function drawMarket(ctx) {
+function drawMarketStall(ctx) {
   const x = 980;
   const y = 100;
   ctx.fillStyle = '#8a5a33';
@@ -378,7 +378,7 @@ function drawMarket(ctx) {
   ctx.fillStyle = '#4a2f10';
   ctx.font = 'bold 15px sans-serif';
   ctx.textAlign = 'center';
-  ctx.fillText('Market — press M', x + 120, y + 52);
+  ctx.fillText('Market — press M', x + 120, y + 14);
 }
 
 function drawPen(ctx, state, time) {
@@ -566,10 +566,6 @@ function drawToolbar(ctx, state, ui) {
   button(ctx, ui, 'shop', x, y + 10, 110, 52, '🛒 Shop (B)');
   x += 118;
   button(ctx, ui, 'market', x, y + 10, 110, 52, '🧺 Sell (M)');
-  ctx.fillStyle = '#cfe8b8';
-  ctx.font = '13px sans-serif';
-  ctx.textAlign = 'left';
-  ctx.fillText('WASD move · Space use tool · Enter sleep', x + 122, y + 36);
 }
 
 function drawShop(ctx, state, ui) {
@@ -851,7 +847,7 @@ export function render(ctx, state, ui, time, hasSaveGame) {
   }
 
   drawHouse(ctx);
-  drawMarket(ctx);
+  drawMarketStall(ctx);
   drawPen(ctx, state, time);
   drawPond(ctx, time);
   drawCrow(ctx, state);

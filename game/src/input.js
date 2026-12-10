@@ -13,10 +13,7 @@ export function createInput(canvas) {
     mouseDown: false,
   };
 
-  const keyName = (e) => {
-    const k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
-    return k;
-  };
+  const keyName = (e) => e.key.toLowerCase();
 
   window.addEventListener('keydown', (e) => {
     const k = keyName(e);
